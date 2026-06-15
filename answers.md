@@ -19,3 +19,27 @@ Result:
 
 Explanation:
 An associative array named seen stores each student name only once. The END block uses length(seen) to count the number of unique students.
+
+## Task 3
+
+Command:
+awk -F',' 'NR>1 && $3=="FINAL" {printf "%-10s %3d\n", $1, $4}' Lab03-data.csv
+
+Result:
+Jackson    169
+Kenji      162
+Shane      193
+Noah       116
+Lucia      200
+Priya      159
+Andrew     123
+Diana      152
+Maria      152
+Eliza      141
+Tomas      163
+Sam        152
+Ava        172
+Chelsey    142
+
+Explanation:
+The condition $3=="FINAL" selects only the FINAL assignment records. The printf statement formats the student name left-aligned and the score right-aligned in columns.
